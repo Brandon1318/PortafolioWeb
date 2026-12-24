@@ -3988,6 +3988,120 @@ input, select, textarea {
 	display: none;
 }
 
+/* Intro: lectura y barra de acción */
+.intro-inner {
+	max-width: 72ch;
+}
+
+.intro-eyebrow {
+	display: inline-block;
+	margin-bottom: 1em;
+	padding: 0.35em 0.9em;
+	border-radius: 999px;
+	font-size: 0.76em;
+	letter-spacing: 0.13em;
+	text-transform: uppercase;
+	background: rgba(255, 255, 255, 0.07);
+	border: 1px solid rgba(255, 255, 255, 0.16);
+	color: rgba(255, 255, 255, 0.85);
+}
+
+.intro-lead {
+	max-width: 65ch;
+	font-size: 1.08em;
+	line-height: 1.75;
+	text-align: justify;
+	color: rgba(255, 255, 255, 0.84);
+}
+
+.intro-lead strong {
+	color: #ffffff;
+	font-weight: 600;
+}
+
+.intro-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 1.4em 2em;
+	margin-top: 2.2em;
+}
+
+.intro-actions {
+	margin: 0 !important;
+}
+
+.intro-profiles {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.85em;
+	padding: 0.45em 0.95em;
+	border-radius: 999px;
+	background: rgba(255, 255, 255, 0.04);
+	border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.intro-profiles__label {
+	font-size: 0.75em;
+	text-transform: uppercase;
+	letter-spacing: 0.14em;
+	color: rgba(255, 255, 255, 0.68);
+}
+
+.intro-profiles .icons {
+	margin: 0 !important;
+	display: flex;
+	align-items: center;
+	gap: 0.35em;
+}
+
+.intro-profiles .icons a {
+	width: 2.1em;
+	height: 2.1em;
+	line-height: 2.1em;
+}
+
+@media screen and (max-width: 736px) {
+	.intro-toolbar {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+
+.intro-inner {
+	max-width: none;
+}
+
+.intro-content {
+	display: inline-block;
+	max-width: 100%;
+}
+
+.intro-content h1 {
+	white-space: nowrap;
+}
+
+.intro-lead {
+	width: 0;
+	min-width: 100%;
+	font-size: 1.08em;
+	line-height: 1.75;
+	text-align: justify;
+	color: rgba(255, 255, 255, 0.84);
+}
+
+/* En móvil permitimos que el título haga salto de línea y quitamos el justificado */
+@media screen and (max-width: 736px) {
+	.intro-content h1 {
+		white-space: normal;
+	}
+
+	.intro-lead {
+		width: auto;
+		text-align: left;
+	}
+}
+
 /* Intro */
 
 	#intro {
