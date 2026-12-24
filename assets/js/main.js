@@ -167,6 +167,68 @@
 
 			});
 
+	// Certificaciones: filtros y modal PDF.
+		$(function() {
+			var filterBtns = document.querySelectorAll('.js-cert-filter');
+			var certCards = document.querySelectorAll('.cert-card');
+
+			filterBtns.forEach(function(btn) {
+				btn.addEventListener('click', function() {
+					var filter = btn.dataset.filter;
+					filterBtns.forEach(function(b) { b.classList.remove('primary'); });
+					btn.classList.add('primary');
+
+					certCards.forEach(function(card) {
+						var match = filter === 'all' || card.dataset.category === filter;
+						card.classList.toggle('is-hidden', !match);
+					});
+				});
+			});
+
+			var modal = document.getElementById('pdfModal');
+			var frame = document.getElementById('pdfModalFrame');
+			var title = document.getElementById('pdfModalTitle');
+			var newTab = document.getElementById('pdfModalNewTab');
+
+			function openPdfModal(url, docTitle) {
+				if (!modal || !frame || !url) return;
+				if (title) title.textContent = docTitle || 'Certificación';
+				if (newTab) newTab.href = url;
+				frame.src = url;
+				modal.classList.add('is-open');
+				modal.setAttribute('aria-hidden', 'false');
+				document.body.style.overflow = 'hidden';
+			}
+
+			function closePdfModal() {
+				if (!modal || !frame) return;
+				modal.classList.remove('is-open');
+				modal.setAttribute('aria-hidden', 'true');
+				frame.src = '';
+				document.body.style.overflow = '';
+			}
+
+			document.addEventListener('click', function(e) {
+				var openBtn = e.target.closest('.js-open-pdf');
+				if (openBtn) {
+					e.preventDefault();
+					openPdfModal(openBtn.dataset.pdf, openBtn.dataset.title);
+					return;
+				}
+
+				if (e.target.closest('[data-close-pdf]')) {
+					e.preventDefault();
+					closePdfModal();
+				}
+			});
+
+			document.addEventListener('keydown', function(e) {
+				if (e.key === 'Escape' && modal && modal.classList.contains('is-open')) {
+					closePdfModal();
+				}
+			});
+		});
+
 	// Features.
 		$('.features')
 			.scrollex({

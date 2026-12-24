@@ -17,7 +17,8 @@
 							<li><a href="#intro">Sobre Mí</a></li>
 							<li><a href="#one">Mis Proyectos </a></li>
 							<li><a href="#two">Habilidades y Conocimientos</a></li>
-							<li><a href="#three">Contacto</a></li>
+							<li><a href="#three">Certificaciones</a></li>
+							<li><a href="#four">Contacto</a></li>
 						</ul>
 					</nav>
 				</div>
@@ -33,7 +34,7 @@
 							<p>Egresado de Ingeniería en Ciencias de la Computación con experiencia práctica en Red Team, pentesting web 
 							   e infraestructura, análisis de vulnerabilidades y OSINT. Certificado como Blue Team Junior Analyst (BTJA), 
 							   combino mi base en desarrollo full-stack (Python/Django, Angular, SQL) y análisis de datos para construir, 
-							   auditar y fortalecer aplicaciones seguras orientadas a resolver problemas reales.</a>
+							   auditar y fortalecer aplicaciones seguras orientadas a resolver problemas reales.
 							</p>
 							<ul class="actions">
 								<li><a href="#one" class="button scrolly">Más información</a></li>
@@ -184,7 +185,7 @@
 								<section>
 									<span class="icon solid major fa-lock"></span> 
 									<h3>Ciberseguridad y Sistemas Operativos</h3>
-									<p> >Administración de sistemas, auditoría de seguridad, OSINT y análisis de vulnerabilidades.</p>
+									<p>Administración de sistemas, auditoría de seguridad, OSINT y análisis de vulnerabilidades.</p>
 									<ul class="alt">
 										<li>Linux (Debian, AlmaLinux, Kali Linux)</li>
 										<li>Windows</li>
@@ -236,41 +237,280 @@
 									</ul>
 								</section>
 							</div>
-							<!--
-							<ul class="actions">
-								<li><a href="generic.html" class="button">Learn more</a></li>
-							</ul>
-							-->
 						</div>
 					</section>
-					<section id="three" class="wrapper style1 fade-up">
+
+				<!-- Certificaciones -->
+					<section id="three" class="wrapper style2 fade-up">
+						<div class="inner">
+							<h2>Certificaciones y Cursos</h2>
+							<p>
+								Formación continua y acreditaciones en ciberseguridad, pentesting, desarrollo, IA y análisis de datos (en PDF).
+							</p>
+
+							<div class="cert-filters" role="group" aria-label="Filtrar certificaciones">
+								<button type="button" class="button small primary js-cert-filter" data-filter="all">Todas (12)</button>
+								<button type="button" class="button small js-cert-filter" data-filter="cyber">Ciberseguridad</button>
+								<button type="button" class="button small js-cert-filter" data-filter="dev-ai">Python e IA</button>
+								<button type="button" class="button small js-cert-filter" data-filter="data">Datos</button>
+							</div>
+
+							<div class="cert-grid">
+								<!-- 1 -->
+								<article class="cert-card" data-category="cyber">
+									<div class="cert-header">
+										<span class="icon solid major fa-shield-alt"></span>
+										<div>
+											<h3>ISC2 Certified in Cybersecurity (CC)</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> ISC2 (Official Online Self-Paced Training)</p>
+										</div>
+									</div>
+									<p class="cert-desc">Fundamentos de seguridad, principios de riesgo, continuidad de negocio y controles operativos.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/ISC2_CC.pdf" data-title="ISC2 Certified in Cybersecurity (CC)">Vista previa</button>
+										<a href="documents/ISC2_CC.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/ISC2_CC.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 2 -->
+								<article class="cert-card" data-category="cyber">
+									<div class="cert-header">
+										<span class="icon solid major fa-user-shield"></span>
+										<div>
+											<h3>Blue Team Junior Analyst</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Security Blue Team</p>
+										</div>
+									</div>
+									<p class="cert-desc">Análisis defensivo, respuesta a incidentes, investigación de logs, forense y OSINT.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/BTJA.pdf" data-title="Blue Team Junior Analyst - Security Blue Team">Vista previa</button>
+										<a href="documents/BTJA.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/BTJA.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 3 -->
+								<article class="cert-card" data-category="cyber">
+									<div class="cert-header">
+										<span class="icon solid major fa-crosshairs"></span>
+										<div>
+											<h3>Introduction to Penetration Testing</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Security Blue Team</p>
+										</div>
+									</div>
+									<p class="cert-desc">Metodología ofensiva, reconocimiento, enumeración y evaluación controlada de vulnerabilidades.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/Intro_Penetration_Testing.pdf" data-title="Introduction to Penetration Testing - Security Blue Team">Vista previa</button>
+										<a href="documents/Intro_Penetration_Testing.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/Intro_Penetration_Testing.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 4 -->
+								<article class="cert-card" data-category="cyber">
+									<div class="cert-header">
+										<span class="icon solid major fa-bug"></span>
+										<div>
+											<h3>Certificado de Ciberseguridad y Hacking Ético</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> BIG school</p>
+										</div>
+									</div>
+									<p class="cert-desc">Seguridad ofensiva y defensiva, vectores de ataque comunes y buenas prácticas de mitigación.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/Ciberseguridad_Hacking_Etico_BIG_School.pdf" data-title="Certificado de Ciberseguridad y Hacking Ético - BIG school">Vista previa</button>
+										<a href="documents/Ciberseguridad_Hacking_Etico_BIG_School.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/Ciberseguridad_Hacking_Etico_BIG_School.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 5 -->
+								<article class="cert-card" data-category="cyber">
+									<div class="cert-header">
+										<span class="icon solid major fa-lock"></span>
+										<div>
+											<h3>Introducción a la Ciberseguridad</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Cisco Networking Academy</p>
+										</div>
+									</div>
+									<p class="cert-desc">Amenazas digitales, protección de datos personales y privacidad en redes y dispositivos.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/Cisco_Intro_Ciberseguridad.pdf" data-title="Introducción a la Ciberseguridad - Cisco Networking Academy">Vista previa</button>
+										<a href="documents/Cisco_Intro_Ciberseguridad.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/Cisco_Intro_Ciberseguridad.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 6 -->
+								<article class="cert-card" data-category="cyber">
+									<div class="cert-header">
+										<span class="icon solid major fa-network-wired"></span>
+										<div>
+											<h3>Introducción a Cisco Packet Tracer</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Cisco Networking Academy</p>
+										</div>
+									</div>
+									<p class="cert-desc">Simulación de topologías, direccionamiento y diagnóstico básico de redes.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/Cisco_Packet_Tracer.pdf" data-title="Introducción a Cisco Packet Tracer - Cisco Networking Academy">Vista previa</button>
+										<a href="documents/Cisco_Packet_Tracer.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/Cisco_Packet_Tracer.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 7 -->
+								<article class="cert-card" data-category="dev-ai">
+									<div class="cert-header">
+										<span class="icon solid major fa-terminal"></span>
+										<div>
+											<h3>Claude Code in Action</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Anthropic</p>
+										</div>
+									</div>
+									<p class="cert-desc">Flujos de trabajo asistidos por IA para desarrollo, refactorización, depuración y automatización.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/Claude_Code_in_Action.pdf" data-title="Claude Code in Action - Anthropic">Vista previa</button>
+										<a href="documents/Claude_Code_in_Action.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/Claude_Code_in_Action.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 8 -->
+								<article class="cert-card" data-category="dev-ai">
+									<div class="cert-header">
+										<span class="icon solid major fa-code"></span>
+										<div>
+											<h3>Programming with Python 3.X</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Simplilearn</p>
+										</div>
+									</div>
+									<p class="cert-desc">Estructuras de datos, programación orientada a objetos, módulos y scripting en Python 3.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/Python_3X_Simplilearn.pdf" data-title="Programming with Python 3.X - Simplilearn">Vista previa</button>
+										<a href="documents/Python_3X_Simplilearn.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/Python_3X_Simplilearn.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 9 -->
+								<article class="cert-card" data-category="dev-ai">
+									<div class="cert-header">
+										<span class="icon solid major fa-file-code"></span>
+										<div>
+											<h3>Introducción a la Programación con Python</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Santander Open Academy</p>
+										</div>
+									</div>
+									<p class="cert-desc">Lógica algorítmica, control de flujo, funciones y resolución de problemas con Python.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/Python_Santander.pdf" data-title="Introducción a la Programación con Python - Santander Open Academy">Vista previa</button>
+										<a href="documents/Python_Santander.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/Python_Santander.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 10 -->
+								<article class="cert-card" data-category="data">
+									<div class="cert-header">
+										<span class="icon solid major fa-table"></span>
+										<div>
+											<h3>Excel</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Santander Open Academy</p>
+										</div>
+									</div>
+									<p class="cert-desc">Fórmulas, limpieza de datos, tablas dinámicas y organización de información.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/Excel_Santander.pdf" data-title="Excel - Santander Open Academy">Vista previa</button>
+										<a href="documents/Excel_Santander.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/Excel_Santander.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 11 -->
+								<article class="cert-card" data-category="data">
+									<div class="cert-header">
+										<span class="icon solid major fa-chart-bar"></span>
+										<div>
+											<h3>Power BI</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Santander Open Academy</p>
+										</div>
+									</div>
+									<p class="cert-desc">Modelado de datos, tableros interactivos y visualización ejecutiva de métricas.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/PowerBI_Santander.pdf" data-title="Power BI - Santander Open Academy">Vista previa</button>
+										<a href="documents/PowerBI_Santander.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/PowerBI_Santander.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+
+								<!-- 12 -->
+								<article class="cert-card" data-category="cyber">
+									<div class="cert-header">
+										<span class="icon solid major fa-shield-alt"></span>
+										<div>
+											<h3>Protección de software y seguridad de la IA</h3>
+											<p class="cert-meta"><strong>Emisor:</strong> Santander X | <strong>Fecha:</strong> Febrero 2026 (4 h)</p>
+										</div>
+									</div>
+									<p class="cert-desc">Curso de finalización con autoevaluación sobre protección de software y seguridad aplicada a IA. Serie: SX-2026-0207000185873.</p>
+									<div class="cert-actions">
+										<button type="button" class="button small js-open-pdf" data-pdf="documents/Proteccion_de_software_y_seguridad_de_la_IA.pdf" data-title="Protección de software y seguridad de la IA - Santander X">Vista previa</button>
+										<a href="documents/Proteccion_de_software_y_seguridad_de_la_IA.pdf" target="_blank" rel="noopener" class="button small">Abrir</a>
+										<a href="documents/Proteccion_de_software_y_seguridad_de_la_IA.pdf" download class="button primary small icon solid fa-download">Descargar</a>
+									</div>
+								</article>
+							</div>
+						</div>
+					</section>
+
+				<!-- Contacto -->
+					<section id="four" class="wrapper style1 fade-up">
 						<div class="inner">
 							<h2>Contacto</h2>
-							<p>Actualmente estoy en busca de nuevas oportunidades, prácticas profesionales y proyectos
-								donde pueda aplicar mis conocimientos en desarrollo full-stack, ciberseguridad, análisis
-								de datos y machine learning.
+							<p>
+								Actualmente estoy en busca de oportunidades de tiempo completo y proyectos tecnológicos donde pueda aportar mis 
+								conocimientos en ciberseguridad (AppSec / Red Team), desarrollo full-stack y análisis de datos
 							</p>
 							
 							<div class="split style1">
 								<section>
 									<h3>¿En qué puedo colaborar?</h3>
 
-									<p>Mi perfil me permite aportar valor en diferentes áreas tecnológicas, integrando desarrollo
-										de software, seguridad, análisis de información y documentación técnica.
+									<p>
+										Mi perfil combina la experiencia práctica en seguridad ofensiva y gestión de vulnerabilidades con bases 
+										sólidas en desarrollo de software, APIs y documentación técnica.
 									</p>
-
+									
 									<ul class="alt">
-										<li>Desarrollo de aplicaciones web Full-Stack con Angular, React, Django y APIs REST.</li>
-										<li>Diseño y gestión de bases de datos SQL para sistemas web y de escritorio.</li>
-										<li>Auditoría básica de seguridad web, análisis de vulnerabilidades y hardening en Linux.</li>
-										<li>Implementación de laboratorios Red Team vs Blue Team en entornos controlados.</li>
-										<li>Análisis de datos, visualización de información y modelos predictivos con R y Python.</li>
-										<li>Documentación técnica, manuales de instalación y reportes de proyectos tecnológicos.</li>
+										<li>
+											<strong>Pruebas de penetración y seguridad en aplicaciones (AppSec):</strong><br>
+											Evaluación y revalidación (recheck) de vulnerabilidades web e infraestructura (IDOR, SQLi, NoSQL Injection, XSS, File Upload, fallos de autorización y gestión de tokens) siguiendo metodologías OWASP.
+										</li>
+										<li>
+											<strong>Reconocimiento y gestión de hallazgos:</strong><br>
+											Actividades de OSINT para mapeo de superficie de ataque, análisis de vulnerabilidades (Burp Suite, Nmap, Nessus, OpenVAS) y elaboración de informes técnicos con evidencias reproducibles y guías de remediación.
+										</li>
+										<li>
+											<strong>Hardening y entornos controlados:</strong><br>
+											Implementación de laboratorios Red Team vs Blue Team, configuración segura de servidores Linux (iptables, Fail2ban, SSH) y monitoreo de tráfico de red (Wireshark).
+										</li>
+										<li>
+											<strong>Desarrollo Full-Stack y APIs:</strong><br>
+											Construcción de aplicaciones web con Python (Django), Node.js, Angular, React y APIs REST, integrando gestión de bases de datos SQL y control de accesos basado en roles (RBAC).
+										</li>
+										<li>
+											<strong>Análisis de datos y Machine Learning:</strong><br>
+											Análisis exploratorio de datos (EDA), visualización de información y modelos predictivos en R y Python.
+										</li>
+										<li>
+											<strong>Documentación técnica:</strong><br>
+											Elaboración de manuales de instalación, guías de auditoría y reportes claros para facilitar la comunicación entre equipos técnicos y clientes.
+										</li>
 									</ul>
 
-									<p>También estoy abierto a aprender nuevas tecnologías y participar en proyectos que representen
-										un reto técnico, especialmente en áreas relacionadas con desarrollo web, ciberseguridad,
-										y analisis de datos.
+									<p>
+										Estoy abierto a nuevos retos técnicos, aprendizaje continuo y colaboración en equipos multidisciplinarios 
+										enfocados en seguridad de aplicaciones, infraestructura y desarrollo de software.
 									</p>
 
 								</section>
@@ -308,12 +548,27 @@
 					</section>
 			</div>
 
+		<!-- Modal visor de PDF -->
+			<div id="pdfModal" class="pdf-modal" aria-hidden="true">
+				<div class="pdf-modal__backdrop" data-close-pdf></div>
+				<div class="pdf-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle">
+					<div class="pdf-modal__bar">
+						<h3 id="pdfModalTitle" style="margin:0;">Certificación</h3>
+						<div style="display:flex; gap:0.5em; align-items:center;">
+							<a id="pdfModalNewTab" href="#" target="_blank" rel="noopener" class="button small">Nueva pestaña</a>
+							<button type="button" class="button small" data-close-pdf>Cerrar</button>
+						</div>
+					</div>
+					<iframe id="pdfModalFrame" src="" title="Vista previa del PDF"></iframe>
+				</div>
+			</div>
+
 		<!-- Footer -->
 			<footer id="footer" class="wrapper style1-alt">
 				<div class="inner">
 					<ul class="menu">
 						<li>Todos los derechos reservados.</li>
-						<li>Diseñado por Brandon Rodrigo Méndez Méndez</a></li>
+						<li>Diseñado por Brandon Rodrigo Méndez Méndez</li>
 					</ul>
 				</div>
 			</footer>
