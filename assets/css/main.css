@@ -4425,3 +4425,47 @@ input, select, textarea {
 		max-width: 100%;
 	}
 }
+
+/* Igualar el encabezado de Mis Proyectos al estilo de Certificaciones y Cursos */
+#one.spotlights > .projects-header {
+	display: block;
+	width: 100%;
+	padding: 4.5em 5em 2.5em 5em;
+	background: transparent;
+	border-bottom: 0;
+	box-sizing: border-box;
+}
+
+#one.spotlights > .projects-header .inner {
+	max-width: 100%;
+	margin: 0;
+	padding: 0;
+}
+
+#one.spotlights > .projects-header h2 {
+	margin: 0 0 0.45em 0;
+}
+
+#one.spotlights > .projects-header p {
+	margin: 0;
+	max-width: none;
+	color: rgba(255, 255, 255, 0.78);
+}
+
+@media screen and (max-width: 1680px) {
+	#one.spotlights > .projects-header {
+		padding: 4em 4em 2.25em 4em;
+	}
+}
+
+@media screen and (max-width: 1280px) {
+	#one.spotlights > .projects-header {
+		padding: 3.5em 3em 2em 3em;
+	}
+}
+
+@media screen and (max-width: 736px) {
+	#one.spotlights > .projects-header {
+		padding: 3em 1.75em 1.75em 1.75em;
+	}
+}
