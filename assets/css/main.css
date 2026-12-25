@@ -4102,6 +4102,62 @@ input, select, textarea {
 	}
 }
 
+/* Centrar todo el bloque de #intro */
+#intro {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center;
+}
+
+#intro .intro-inner {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	max-width: 100%;
+	margin: 0 auto;
+}
+
+.intro-content {
+	display: inline-block;
+	max-width: 100%;
+	text-align: center;
+}
+
+.intro-content h1 {
+	white-space: nowrap;
+}
+
+.intro-lead {
+	width: 0;
+	min-width: 100%;
+	font-size: 1.08em;
+	line-height: 1.75;
+	text-align: justify;
+	text-align-last: center; /* centra la última línea para que no se vea cargada a la izquierda */
+	color: rgba(255, 255, 255, 0.84);
+}
+
+.intro-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 1.4em 2em;
+	margin-top: 2.2em;
+}
+
+@media screen and (max-width: 736px) {
+	.intro-content h1 {
+		white-space: normal;
+	}
+
+	.intro-lead {
+		width: auto;
+		text-align: center;
+	}
+}
+
 /* Intro */
 
 	#intro {
@@ -4139,3 +4195,233 @@ input, select, textarea {
 			}
 
 		}
+
+/* Ajuste fino: alineación exacta, separadores compactos y mejor ritmo vertical */
+.intro-meta-line {
+	list-style: none;
+	width: 100%;
+	padding: 0.95em 0 0 0;
+	margin: 1.35em 0 0 0;
+	border-top: 1px solid rgba(255, 255, 255, 0.14);
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5em 0; /* quitamos el gap horizontal extra para controlar el espacio desde ::before */
+	font-size: 0.92em;
+	color: rgba(255, 255, 255, 0.78);
+}
+
+.intro-meta-line li {
+	display: inline-flex;
+	align-items: center;
+	padding-left: 0 !important;
+	gap: 0.4em;
+}
+
+.intro-meta-line li + li::before {
+	content: "·";
+	margin: 0 0.85em;
+	color: rgba(255, 255, 255, 0.35);
+}
+
+.intro-meta-line a {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4em;
+	color: rgba(255, 255, 255, 0.92);
+	text-decoration: none;
+	border-bottom: 1px solid transparent;
+	transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.intro-meta-line a:hover {
+	color: #ffffff;
+	border-bottom-color: rgba(255, 255, 255, 0.65);
+}
+
+.intro-meta-line .icon {
+	font-size: 0.95em;
+	opacity: 0.82;
+}
+
+.intro-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: flex-start;
+	align-items: center;
+	margin-top: 2em;
+}
+
+/* Quita el sangrado izquierdo que mete Hyperspace en ul.actions */
+.intro-actions {
+	margin: 0 !important;
+	padding: 0 !important;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.85em;
+}
+
+.intro-actions li {
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+@media screen and (max-width: 736px) {
+	.intro-meta-line {
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 0.55em;
+	}
+
+	.intro-meta-line li + li::before {
+		content: none;
+		margin: 0;
+	}
+}
+
+/* Centrar línea de metadatos y botones en #intro */
+.intro-meta-line {
+	list-style: none;
+	width: 100%;
+	padding: 0.95em 0 0 0;
+	margin: 1.35em auto 0 auto;
+	border-top: 1px solid rgba(255, 255, 255, 0.14);
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 0.5em 0;
+	font-size: 0.92em;
+	color: rgba(255, 255, 255, 0.78);
+}
+
+.intro-meta-line li {
+	display: inline-flex;
+	align-items: center;
+	padding-left: 0 !important;
+	gap: 0.4em;
+}
+
+.intro-meta-line li + li::before {
+	content: "·";
+	margin: 0 0.85em;
+	color: rgba(255, 255, 255, 0.35);
+}
+
+.intro-meta-line a {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4em;
+	color: rgba(255, 255, 255, 0.92);
+	text-decoration: none;
+	border-bottom: 1px solid transparent;
+	transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.intro-meta-line a:hover {
+	color: #ffffff;
+	border-bottom-color: rgba(255, 255, 255, 0.65);
+}
+
+.intro-meta-line .icon {
+	font-size: 0.95em;
+	opacity: 0.82;
+}
+
+.intro-toolbar {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	margin-top: 2em;
+}
+
+.intro-actions {
+	margin: 0 auto !important;
+	padding: 0 !important;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 0.85em;
+}
+
+.intro-actions li {
+	padding: 0 !important;
+	margin: 0 !important;
+}
+
+@media screen and (max-width: 736px) {
+	.intro-meta-line {
+		flex-direction: column;
+		align-items: center;
+		gap: 0.55em;
+	}
+
+	.intro-meta-line li + li::before {
+		content: none;
+		margin: 0;
+	}
+}
+
+/* Contacto a ancho completo y legible */
+#four .contact-collab {
+	max-width: 88ch;
+	margin-top: 1.5em;
+}
+
+#four .contact-collab ul.alt > li {
+	padding: 1.15em 0;
+}
+
+/* Tarjetas de certificaciones: columna estrecha, alineación uniforme y botones al fondo */
+.cert-grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 1.5em;
+	align-items: stretch;
+}
+
+.cert-card {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+
+.cert-header {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.9em;
+}
+
+.cert-desc {
+	max-width: 32ch; /* ancho estrecho y constante para el párrafo */
+	margin: 1em 0 1.4em 0;
+	line-height: 1.65;
+	flex: 1 0 auto; /* empuja .cert-actions hacia abajo para alinear botones */
+	overflow-wrap: break-word;
+	hyphens: auto;
+}
+
+.cert-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6em;
+	margin-top: auto;
+}
+
+@media screen and (max-width: 980px) {
+	.cert-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media screen and (max-width: 736px) {
+	.cert-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.cert-desc {
+		max-width: 100%;
+	}
+}
